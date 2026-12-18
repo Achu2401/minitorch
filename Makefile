@@ -1,10 +1,10 @@
 SHELL := /bin/bash
 
 all:
-	@echo -e "\n USE 'make env' TO GENERATE THE VIRTUALENV FOR THIS PROJECT! 👨‍💻 💬 THIS IS THE FIRST COMMAND YOU SHOULD RUN! 💬 \n"
-	@echo -e "\n USE 'make doc' TO GENERATE DOCUMENTATION FOR THIS PROJECT! DOCUMENTATION IS AVAILABLE IN docs/__build/html 📁  \n"
-	@echo -e "\n USE 'make tests' TO RUN TESTS FOR THIS PROJECT! 🧪"
-	@echo -e "\n USE 'make clean' TO REMOVE YOUR VIRTUAL ENVIROMENT! ❌"
+	@echo -e "\n USE 'make env' TO GENERATE THE VIRTUALENV FOR THIS PROJECT! THIS IS THE FIRST COMMAND YOU SHOULD RUN! \n"
+	@echo -e "\n USE 'make doc' TO GENERATE DOCUMENTATION FOR THIS PROJECT! DOCUMENTATION IS AVAILABLE IN docs/__build/html \n"
+	@echo -e "\n USE 'make tests' TO RUN TESTS FOR THIS PROJECT!"
+	@echo -e "\n USE 'make clean' TO REMOVE YOUR VIRTUAL ENVIROMENT!"
 
 # Creates documentation
 doc:

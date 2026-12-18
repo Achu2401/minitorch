@@ -1,30 +1,30 @@
-# 🔥 Minitorch: A Tiny Pytorch Clone for Learning Deep Learning Frameworks
+# Minitorch: A Tiny Pytorch Clone for Learning Deep Learning Frameworks
 
-Welcome to **Minitorch**! 🎉 This project is an academic Pytorch clone designed to help you dive deep into the mathematics, design choices, and programming challenges behind the famous Deep Learning & Tensors framework, Pytorch.
+Welcome to **Minitorch**! This project is an academic Pytorch clone designed to help you dive deep into the mathematics, design choices, and programming challenges behind the famous Deep Learning & Tensors framework, Pytorch.
 
-## 🌟 What is Minitorch?
+## What is Minitorch?
 
 Minitorch is a lightweight framework created for educational purposes. Its goal is to give you a solid understanding of the foundational concepts in deep learning, by allowing you to:
 
-- 🧠 Grasp the **underlying mathematics** behind tensors and neural networks.
-- 🛠️ Explore **design choices** made in a deep learning framework.
-- 💻 Tackle **programming intricacies** involved in building such a system from scratch.
+- Grasp the **underlying mathematics** behind tensors and neural networks.
+- Explore **design choices** made in a deep learning framework.
+- Tackle **programming intricacies** involved in building such a system from scratch.
 
-## 🚀 Features
+## Features
 
-- **Tensors**: Support for vector and matrix mathematical operations 🧮.
-- **Optimization Algorithms**: Implementations of algorithms like Stochastic Gradient Descent (SGD) 🔄.
-- **Automatic Differentiation Engine**: Build and compute gradients automatically for training neural networks 🧮✨.
+- **Tensors**: Support for vector and matrix mathematical operations.
+- **Optimization Algorithms**: Implementations of algorithms like Stochastic Gradient Descent (SGD).
+- **Automatic Differentiation Engine**: Build and compute gradients automatically for training neural networks.
 - **Neural Network Components**:
   - **Linear Layer**: Fully connected neural network layer.
-  - **Activation Functions**: Classes like Sigmoid, ReLU, and more! 🔌⚡.
-  - **Loss functions**: Loss functions for computing your network loss, such as Binary Cross Entropy! 🤖​
+  - **Activation Functions**: Classes like Sigmoid, ReLU, and more!.
+  - **Loss functions**: Loss functions for computing your network loss, such as Binary Cross Entropy!
 
-## 📝 Example
+## Example
 
-Minitorch comes with an example notebook where you can train a Multi-Layer Perceptron (MLP) to learn the AND logic function. 🤖💡
+Minitorch comes with an example notebook where you can train a Multi-Layer Perceptron (MLP) to learn the AND logic function.
 
-## 🛠️ Getting Started
+## Getting Started
 
 Building the project is simple! Here's how to get started:
 
@@ -34,34 +34,34 @@ Building the project is simple! Here's how to get started:
    cd minitorch
    ```
 
-2. Build your virtual enviroment for generating documentation (right now only available to make users 🐧​)
+2. Build your virtual enviroment for generating documentation (right now only available to make users)
    ```bash
     make env
    ```
 
 ## Prerequisites
-* make tool installed 🐧.
-* git installed 🎯​.
-* Python 3.x installed 🐍.
+* make tool installed.
+* git installed.
+* Python 3.x installed.
 
-## 📚 Documentation
+## Documentation
 
-Full documentation can be automatically generated with the make doc command. Explore the intricacies of the framework and dive deep into the code! 📖🔍 Just make sure to first run ```make env```
+Full documentation can be automatically generated with the make doc command. Explore the intricacies of the framework and dive deep into the code! Just make sure to first run ```make env```
 
-## 🎓 For Educators
+## For Educators
 
-Are you a teacher? 📚👩‍🏫👨‍🏫
+Are you a teacher?
 
 If you'd like to use Minitorch in your classes, feel free to reach out to me via email at sebastian.conde@alumnos.upm.es. I'm happy to help and provide additional resources!
 
-## 🤝 Contributing
+## Contributing
 
-Contributions are welcome! If you're interested in contributing to Minitorch, please send an email to sebastian.conde@alumnos.upm.es. Let's make this framework better together! 💪🌟
+Contributions are welcome! If you're interested in contributing to Minitorch, please send an email to sebastian.conde@alumnos.upm.es. Let's make this framework better together!
 
-## 🔖 Version
+## Version
 
 Current version: ***1.0.0***
 
 ---
 
-Thank you for checking out Minitorch! I hope you find it as exciting and educational as I do. Happy coding! 🎉🚀
+Thank you for checking out Minitorch! I hope you find it as exciting and educational as I do. Happy coding!
